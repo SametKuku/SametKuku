@@ -8,7 +8,7 @@
 
 Building modern web platforms, mobile apps and digital products.
 
- [Email](mailto:zsamet996@gmail.com) • [GitHub](https://github.com/SametKuku)
+[Support](mailto:destek@temassoftware.com) • [GitHub](https://github.com/SametKuku) • [X](https://x.com/samettkuku)
 
 </div>
 
@@ -47,9 +47,8 @@ Building modern web platforms, mobile apps and digital products.
 
 ## 📬 Contact
 
-Email: [info@sametkuku.com](mailto:info@sametkuku.com)
-<br>
-X: [[https://x.com/samettkuku](https://x.com/samettkuku)]
+- 📧 Support: [destek@temassoftware.com](mailto:destek@temassoftware.com)
+- 🐦 X: [@samettkuku](https://x.com/samettkuku)
 
 ---
 
